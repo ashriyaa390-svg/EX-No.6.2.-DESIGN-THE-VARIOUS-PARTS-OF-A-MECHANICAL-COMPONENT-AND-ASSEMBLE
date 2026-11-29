@@ -57,8 +57,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+
 
 ## OUTPUT:
 <img width="597" height="662" alt="Screenshot 2026-11-29 130558" src="https://github.com/user-attachments/assets/336e8353-eecd-477b-b2be-92764ba9e65b" />
